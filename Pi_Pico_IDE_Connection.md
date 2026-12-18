@@ -2,7 +2,7 @@
 
 ## First Sideload Firmware to Hardware
 
-Side load the [correct firmware](_Firmware) to the Raspberry Pi Pico/Pico 2
+Side load the [correct firmware](https://micropython.org/download/?port=rp2) to the Raspberry Pi Pico/Pico 2
 
 > [!Note]
 > Bootloaders for all MicroPython compatible controllers source here: [https://micropython.org/download/](https://micropython.org/download/)

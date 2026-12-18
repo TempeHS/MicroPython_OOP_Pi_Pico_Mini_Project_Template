@@ -31,7 +31,7 @@ Abstraction in Object-Oriented Programming (OOP) is a principle that focuses on 
 3. Name the file `led_light.py`
 4. Copy the Class only to `project\lib\led_light.py`
 
-![Create a new file on Wokwi](/images/wokwi_new_file.png)
+Create a new file on Wokwi
 
 ```Python
 from led_light import Led_Light

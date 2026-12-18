@@ -12,7 +12,7 @@
   - [Implement the TrafficLightSubsystem States](#define-the-trafficlightsubsystem-states)
   - [Define the PedestrianSubsystem](#define-the-pedestriansubsystem)
   - [Implement the PedestrianSubsystem States](#define-the-pedestriansubsystem-states)
-- [Implement a Driver to Test the Subsystem](implement-a-driver-to-test-the-subsystem)
+- [Implement a Driver to Test the Subsystem](#implement-a-driver-to-test-the-subsystem)
 
 ## Multiple Inheritance
 Multiple Inheritance is used to inherit the properties of multiple classes. However, Python does not allow multiple inheritance from classes that have incompatible memory layouts at the C level, which is common with hardware in MicroPython.
